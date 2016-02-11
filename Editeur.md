@@ -2,4 +2,4 @@
 
 Plugins : 
 
-typeScript : > ctrl+shift +p --> pck in --> typeScript
+typeScript : `ctrl+shift +p --> pck in --> typeScript`
